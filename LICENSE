@@ -1,19 +1,35 @@
-PROPRIETARY LICENSE — SNSX VAULT
+SNSX VAULT — PROPRIETARY LICENSE
 
 Copyright (c) 2026 Satya Narayan Sahu. All Rights Reserved.
 
-This software, source code, binaries, documentation, designs, screenshots, and all associated
-materials (the "Software") are the exclusive property of Satya Narayan Sahu.
+This software, including the application, source snapshot, documentation, screenshots,
+diagrams, designs, and all associated materials (the "Software"), is the exclusive
+property of Satya Narayan Sahu.
 
-PERMISSIONS: NONE GRANTED.
+LIMITED PERMISSION
 
-You are NOT permitted to:
-- Use, copy, modify, merge, publish, distribute, sublicense, or sell the Software.
-- Use the Software for commercial purposes.
-- Reverse engineer, decompile, disassemble, or attempt to derive source code.
-- Remove or alter watermark, label, copyright, or ownership notices.
+You may download and run the unmodified application for personal, non-commercial
+evaluation only. All other rights are expressly reserved.
 
-The Software is provided for viewing/reference only under explicit written permission from the owner.
-Any unauthorized use is strictly prohibited and may result in legal action.
+PROHIBITED USES
+
+You may not:
+- edit, modify, patch, or create derivative works from the Software;
+- copy, redistribute, sublicense, sell, rent, or commercially exploit the Software;
+- reverse engineer, decompile, disassemble, or attempt to derive source code;
+- remove, obscure, or alter any watermark, ownership label, copyright, or notice;
+- use the Software, screenshots, diagrams, or documentation in another product,
+  repository, or commercial offering;
+- use the Software for commercial purposes without prior written permission.
+
+SECURITY LABEL
+
+The distribution build is labeled "Controlled by Satya Narayan Sahu" in its bundle
+metadata and distribution notice.
+
+NO WARRANTY
+
+The Software is provided "AS IS", without warranty of any kind, express or implied.
+The author is not liable for any damages arising from its use.
 
 Controlled by Satya Narayan Sahu.
