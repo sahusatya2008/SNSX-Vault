@@ -233,17 +233,17 @@ sequenceDiagram
     autonumber
     actor User
     participant App as SNSX Vault
-    participant KDF as PBKDF2-SHA256
+    participant KDF as PBKDF2 SHA256
     participant Vault as VaultManager
-    participant Disk as vault.json + keycheck.bin
+    participant Disk as Vault Key Check
 
     User->>App: Enter master password
-    App->>KDF: password + random salt + 310,000 iterations
-    KDF-->>App: 256-bit candidate key
-    App->>Disk: Read encrypted key-check payload
+    App->>KDF: password plus random salt plus 310000 iterations
+    KDF-->>App: 256 bit candidate key
+    App->>Disk: Read encrypted key check payload
     App->>Vault: Decrypt and verify
     alt verification succeeds
-        Vault-->>App: Unlocked; key held in memory
+        Vault-->>App: Unlocked with key held in memory
     else verification fails
         Vault-->>App: Remain locked
     end
@@ -266,21 +266,21 @@ sequenceDiagram
     actor User
     participant Cam as Camera
     participant Face as FaceAnalyzer
-    participant Model as SFace (Core ML)
+    participant Model as SFace Core ML
     participant Auth as FaceAuthManager
     participant KC as Keychain
 
-    User->>Cam: Look at the camera + blink
-    Cam->>Face: Frames (~13 fps analysis)
-    Face->>Face: Detect face, eyes, lighting, sharpness
-    Face->>Model: Extract 128-d embedding
+    User->>Cam: Look at the camera and blink
+    Cam->>Face: Frames at up to 13 fps
+    Face->>Face: Detect face eyes lighting sharpness
+    Face->>Model: Extract 128d embedding
     Model-->>Auth: Embedding
     Auth->>Auth: Compare with encrypted templates
-    alt 3 consecutive matches + natural blink
-        Auth->>KC: Release template key + vault key
+    alt three consecutive matches plus blink
+        Auth->>KC: Release template key and vault key
         Auth-->>Cam: Unlock
     else no match or no blink
-        Auth-->>Cam: Deny; stay locked
+        Auth-->>Cam: Deny and stay locked
     end
 ```
 
